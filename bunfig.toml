@@ -1,0 +1,4 @@
+# Keep Bun's install cache inside the workspace so commands work in sandboxed
+# environments where the default OS temp/cache dirs are not writable.
+[install]
+cache = "./.bun-cache"

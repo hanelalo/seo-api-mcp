@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.bun-cache/
+.bun-tmp/
+.secrets/
+.env
+*.log
+.DS_Store

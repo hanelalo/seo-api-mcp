@@ -1,0 +1,25 @@
+{
+  "name": "seo-api-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that exposes SEO APIs (Google Search Console first) to AI agents",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "build": "bun build --compile src/index.ts --outfile dist/seo-api-mcp",
+    "build:mac-arm64": "bun build --compile --target=bun-darwin-arm64 src/index.ts --outfile dist/seo-api-mcp-darwin-arm64",
+    "build:mac-x64": "bun build --compile --target=bun-darwin-x64 src/index.ts --outfile dist/seo-api-mcp-darwin-x64",
+    "build:linux-x64": "bun build --compile --target=bun-linux-x64 src/index.ts --outfile dist/seo-api-mcp-linux-x64"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.16.0",
+    "jose": "^6.0.11",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.8.0"
+  }
+}
